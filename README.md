@@ -1,4 +1,25 @@
-# LocomotorBox
+# Jihwan Myung
+
+Personal homepage: **https://jihwanmyung.github.io/**
+
+A lightweight static site with research, selected publications, teaching, and
+contact information. GitHub Pages publishes the `master` branch at the repository
+root. No build step, third-party scripts, analytics, or account sign-in is required.
+
+- `index.html`: content and metadata
+- `assets/site.css`: responsive design and print styles
+- `assets/site.js`: footer year
+- `assets/jihwan-myung-locobox.webp`: the owner's selected photograph, optimized
+  from the lab website's original without changing its content
+- `assets/jost-latin.woff2`: locally hosted Jost font, licensed under the adjacent
+  `OFL-Jost.txt`
+
+Preview locally with `python3 -m http.server 51814 --bind 127.0.0.1`.
+The lab's separate website is https://braintimelab.github.io/.
+
+## Original LocomotorBox project
+
+The original code and documentation below are retained in this repository.
 
 LocomotorBox is a set of Arduino software and GUI interface for running 10 Locomotor-Boxes with pre-set schedules.
 
