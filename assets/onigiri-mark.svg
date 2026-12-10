@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">Onigiri clock mark</title>
+<path fill="#244c67" fill-rule="evenodd" d="M128 23c13 0 23 7 31 20l77 130c14 24-2 52-28 52H48c-26 0-42-28-28-52L97 43c8-13 18-20 31-20Z M113 173a25 25 0 1 0-50 0 25 25 0 1 0 50 0Z M193 173a25 25 0 1 0-50 0 25 25 0 1 0 50 0Z"/>
+<path d="m88 159 0 14 12 5m56-14 12 9 6-13" fill="none" stroke="#244c67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="88" cy="173" r="4.8" fill="#244c67"/><circle cx="168" cy="173" r="4.8" fill="#244c67"/>
+</svg>
