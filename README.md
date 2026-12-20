@@ -2,13 +2,14 @@
 
 Personal homepage: **https://jihwanmyung.github.io/**
 
-A lightweight static site with research, selected publications, teaching, and
+A lightweight static site with research, publications, teaching, and
 contact information. GitHub Pages publishes the `master` branch at the repository
 root. No build step, third-party scripts, analytics, or account sign-in is required.
 
 - `index.html`: content and metadata
 - `assets/site.css`: responsive design and print styles
 - `assets/site.js`: footer year
+- `assets/publications.js`: live updates from the lab publication list
 - `assets/jihwan-myung-locobox.webp`: the owner's selected photograph, optimized
   from the lab website's original without changing its content
 - `assets/jost-latin.woff2`: locally hosted Jost font, licensed under the adjacent
@@ -16,6 +17,30 @@ root. No build step, third-party scripts, analytics, or account sign-in is requi
 
 Preview locally with `python3 -m http.server 51814 --bind 127.0.0.1`.
 The lab's separate website is https://braintimelab.github.io/.
+
+## Publication updates
+
+Edit the [English Braintime Lab publication list](https://braintimelab.github.io/publications.html)
+as usual. Each visit checks the published list. Visible tabs check again every
+ten minutes and catch up when reopened. The homepage follows the lab's order
+and shows entries credited to Jihwan Myung, including edited volumes. There is
+no second publishing step, access token or scheduled job.
+
+The browser reads the lab's public HTML without credentials. It expects
+`section.publication-year` inside `.publications` with an ID such as `year-2026`
+or `edited-volumes`, and ordered list entries starting with `Authors (YYYY).`.
+Keep the title as the first link, or use a plain title followed by a period
+and the publication details. A trailing link can point to a preprint.
+
+The HTML in this repository remains a fallback for visits without JavaScript
+or when the source cannot be read. Each `data-lab` value identifies the source
+citation and links at the time the corresponding row was curated. Unchanged
+rows keep their local formatting and additional links. New or revised rows are
+rendered from the lab page. A failed refresh leaves the displayed list intact.
+
+To test the refresh with simulated lab changes, start the preview above,
+then run `playwright-cli open http://127.0.0.1:51814/` and
+`playwright-cli run-code "$(cat tests/publications.js)"`.
 
 ## Original LocomotorBox project
 
